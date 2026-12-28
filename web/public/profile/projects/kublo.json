@@ -1,0 +1,133 @@
+{
+  "title": "Kublo",
+  "subtitle": "Habit tracker for iPhone and Android that turns your habits into colorful blocks — tap a tile when you've done it and watch your week build up. Coming soon to the App Store and Google Play.",
+  "tags": [
+    "Kotlin",
+    "KMP",
+    "Compose Multiplatform",
+    "Koin",
+    "Widgets"
+  ],
+  "actions": [
+    {
+      "label": "Privacy Policy",
+      "href": "/kublo-privacy-policy.html",
+      "variant": "outline"
+    },
+    {
+      "label": "Support",
+      "href": "/kublo-support.html",
+      "variant": "outline"
+    },
+    {
+      "label": "All Projects",
+      "href": "/projects",
+      "variant": "outline"
+    }
+  ],
+  "sections": [
+    {
+      "labelKey": "overview",
+      "titleBefore": "Small steps,",
+      "titleHighlight": "block by block",
+      "description": "Every habit in Kublo is a tile. Tap it when you've done it, and a block joins your week. Plan habits for fixed days or a weekly goal, check them off from the home screen, and look back on your week, month and year. There is no account and there are no ads; your habits stay on your device.",
+      "features": [
+        "Check off a habit with one tap",
+        "Fixed days, weekly goals such as 3 times a week, and counted goals such as 8 glasses of water",
+        "Reminders at the time you choose",
+        "Home-screen widgets on both platforms that check off habits",
+        "Week, month and year history with current and best streaks",
+        "Correct past days, and move your habits between iPhone and Android with a backup file",
+        "Light and dark themes, 25 languages, and layouts for tablets and foldables"
+      ],
+      "images": [
+        "images/projects/kublo_today.png",
+        "images/projects/kublo_month.png"
+      ],
+      "imageAlt": "Kublo Today and History screens",
+      "reverse": false
+    },
+    {
+      "labelKey": "architecture",
+      "titleBefore": "One codebase,",
+      "titleHighlight": "two platforms",
+      "description": "Kublo's screens and business logic are written once with Kotlin and Compose Multiplatform and run on both Android and iOS. Only what belongs to the platform is native: Glance widgets on Android, WidgetKit widgets in SwiftUI on iOS, and the delivery of reminders.",
+      "features": [
+        "Shared UI, view models, Room database and navigation for Android and iOS",
+        "Feature modules split into domain, data, navigation and presentation layers",
+        "A custom Gradle plugin that fails the build when a module breaks the dependency rules",
+        "Convention Plugins & Version Catalog for build logic",
+        "Pro subscriptions and lifetime purchase on both stores through RevenueCat",
+        "Shared tests for the domain, view models, backup and reminders"
+      ],
+      "images": [
+        "images/projects/kublo_detail.png",
+        "images/projects/kublo_dark.png"
+      ],
+      "imageAlt": "Kublo habit detail and dark theme",
+      "reverse": true
+    }
+  ],
+  "techStack": [
+    {
+      "title": "Kotlin",
+      "color": "#a78bfa"
+    },
+    {
+      "title": "Kotlin Multiplatform",
+      "color": "#67e8f9"
+    },
+    {
+      "title": "Compose Multiplatform",
+      "color": "#a5b4fc"
+    },
+    {
+      "title": "Clean Architecture",
+      "color": "#86efac"
+    },
+    {
+      "title": "Multi-Module",
+      "color": "#fde047"
+    },
+    {
+      "title": "Koin",
+      "color": "#fdba74"
+    },
+    {
+      "title": "Navigation 3",
+      "color": "#f9a8d4"
+    },
+    {
+      "title": "Coroutines & Flow",
+      "color": "#5eead4"
+    },
+    {
+      "title": "Room Database",
+      "color": "#fca5a5"
+    },
+    {
+      "title": "DataStore",
+      "color": "#a78bfa"
+    },
+    {
+      "title": "Glance Widgets",
+      "color": "#67e8f9"
+    },
+    {
+      "title": "WidgetKit & SwiftUI",
+      "color": "#a5b4fc"
+    },
+    {
+      "title": "RevenueCat",
+      "color": "#86efac"
+    },
+    {
+      "title": "Firebase",
+      "color": "#fde047"
+    },
+    {
+      "title": "Convention Plugins",
+      "color": "#fdba74"
+    }
+  ]
+}

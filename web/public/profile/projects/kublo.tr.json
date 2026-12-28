@@ -1,0 +1,133 @@
+{
+  "title": "Kublo",
+  "subtitle": "iPhone ve Android için alışkanlıklarınızı renkli bloklara dönüştüren alışkanlık takip uygulaması — yaptığınızda karosuna dokunun, haftanızın dolduğunu görün. Yakında App Store ve Google Play'de.",
+  "tags": [
+    "Kotlin",
+    "KMP",
+    "Compose Multiplatform",
+    "Koin",
+    "Widgets"
+  ],
+  "actions": [
+    {
+      "label": "Gizlilik Politikası",
+      "href": "/kublo-privacy-policy.tr.html",
+      "variant": "outline"
+    },
+    {
+      "label": "Destek",
+      "href": "/kublo-support.html",
+      "variant": "outline"
+    },
+    {
+      "label": "Tüm Projeler",
+      "href": "/projects",
+      "variant": "outline"
+    }
+  ],
+  "sections": [
+    {
+      "labelKey": "overview",
+      "titleBefore": "Küçük adımlar,",
+      "titleHighlight": "blok blok",
+      "description": "Kublo'da her alışkanlık bir karodur. Yaptığınızda dokunun, haftanıza bir blok eklensin. Alışkanlıklarınızı belirli günlere ya da haftalık bir hedefe göre planlayın, ana ekrandan işaretleyin; haftanıza, ayınıza ve yılınıza dönüp bakın. Hesap ve reklam yok; alışkanlıklarınız cihazınızda kalır.",
+      "features": [
+        "Alışkanlığı tek dokunuşla işaretleme",
+        "Belirli günler, haftada 3 kez gibi haftalık hedefler ve 8 bardak su gibi sayılı hedefler",
+        "Seçtiğiniz saatte hatırlatma",
+        "Her iki platformda da alışkanlık işaretlenebilen ana ekran widget'ları",
+        "Mevcut ve en iyi seriyle birlikte hafta, ay ve yıl geçmişi",
+        "Geçmiş günleri düzeltme ve yedek dosyasıyla iPhone ile Android arasında taşıma",
+        "Açık ve koyu tema, 25 dil, tablet ve katlanabilir telefon düzenleri"
+      ],
+      "images": [
+        "images/projects/kublo_today.tr.png",
+        "images/projects/kublo_month.tr.png"
+      ],
+      "imageAlt": "Kublo Bugün ve Geçmiş ekranları",
+      "reverse": false
+    },
+    {
+      "labelKey": "architecture",
+      "titleBefore": "Tek kod tabanı,",
+      "titleHighlight": "iki platform",
+      "description": "Kublo'nun ekranları ve iş mantığı Kotlin ve Compose Multiplatform ile bir kez yazılır, hem Android'de hem iOS'ta çalışır. Yalnızca platforma özgü kısımlar yereldir: Android'de Glance, iOS'ta SwiftUI ile yazılmış WidgetKit widget'ları ve hatırlatıcıların iletilmesi.",
+      "features": [
+        "Android ve iOS için ortak arayüz, view model'ler, Room veritabanı ve gezinme",
+        "Domain, data, navigation ve presentation katmanlarına ayrılmış özellik modülleri",
+        "Bir modül bağımlılık kurallarını bozduğunda derlemeyi durduran özel Gradle eklentisi",
+        "Derleme mantığı için Convention Plugins & Version Catalog",
+        "RevenueCat ile iki mağazada da Pro abonelik ve ömür boyu satın alma",
+        "Domain, view model, yedekleme ve hatırlatıcılar için ortak testler"
+      ],
+      "images": [
+        "images/projects/kublo_detail.tr.png",
+        "images/projects/kublo_dark.tr.png"
+      ],
+      "imageAlt": "Kublo alışkanlık ayrıntısı ve koyu tema",
+      "reverse": true
+    }
+  ],
+  "techStack": [
+    {
+      "title": "Kotlin",
+      "color": "#a78bfa"
+    },
+    {
+      "title": "Kotlin Multiplatform",
+      "color": "#67e8f9"
+    },
+    {
+      "title": "Compose Multiplatform",
+      "color": "#a5b4fc"
+    },
+    {
+      "title": "Clean Architecture",
+      "color": "#86efac"
+    },
+    {
+      "title": "Multi-Module",
+      "color": "#fde047"
+    },
+    {
+      "title": "Koin",
+      "color": "#fdba74"
+    },
+    {
+      "title": "Navigation 3",
+      "color": "#f9a8d4"
+    },
+    {
+      "title": "Coroutines & Flow",
+      "color": "#5eead4"
+    },
+    {
+      "title": "Room Database",
+      "color": "#fca5a5"
+    },
+    {
+      "title": "DataStore",
+      "color": "#a78bfa"
+    },
+    {
+      "title": "Glance Widgets",
+      "color": "#67e8f9"
+    },
+    {
+      "title": "WidgetKit & SwiftUI",
+      "color": "#a5b4fc"
+    },
+    {
+      "title": "RevenueCat",
+      "color": "#86efac"
+    },
+    {
+      "title": "Firebase",
+      "color": "#fde047"
+    },
+    {
+      "title": "Convention Plugins",
+      "color": "#fdba74"
+    }
+  ]
+}
