@@ -13,6 +13,18 @@
             ]
         },
         {
+            "slug": "kublo",
+            "image": "images/projects/kublo_feature.png",
+            "title": "Kublo",
+            "bodyText": "Habit tracker for iPhone and Android that builds your week block by block, with home-screen widgets, reminders and history — one shared Compose Multiplatform codebase. Coming soon to the App Store and Google Play.",
+            "tags": [
+                "Kotlin",
+                "KMP",
+                "Compose",
+                "Widgets"
+            ]
+        },
+        {
             "slug": "smartcodesorter",
             "image": "images/projects/smart_code_sorter_x.png",
             "title": "Smart Code Sorter X",

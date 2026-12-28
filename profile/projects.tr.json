@@ -13,6 +13,18 @@
             ]
         },
         {
+            "slug": "kublo",
+            "image": "images/projects/kublo_feature.tr.png",
+            "title": "Kublo",
+            "bodyText": "Haftanızı blok blok dolduran iPhone ve Android alışkanlık takip uygulaması; ana ekran widget'ları, hatırlatıcılar ve geçmiş görünümüyle — tek ortak Compose Multiplatform kod tabanı. Yakında App Store ve Google Play'de.",
+            "tags": [
+                "Kotlin",
+                "KMP",
+                "Compose",
+                "Widgets"
+            ]
+        },
+        {
             "slug": "smartcodesorter",
             "image": "images/projects/smart_code_sorter_x.png",
             "title": "Smart Code Sorter X",
